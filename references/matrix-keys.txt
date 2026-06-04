@@ -47,6 +47,7 @@ microsoft.keyvault/vaults
 microsoft.kusto/clusters
 microsoft.logic/workflows
 microsoft.machinelearningservices/workspaces
+microsoft.managedidentity/userassignedidentities
 microsoft.netapp/netappaccounts
 microsoft.network/applicationgateways
 microsoft.network/azurefirewalls
@@ -74,6 +75,7 @@ microsoft.network/virtualnetworkgateways
 microsoft.network/virtualnetworks
 microsoft.operationalinsights/workspaces
 microsoft.operationsmanagement/solutions
+microsoft.portal/dashboards
 microsoft.recoveryservices/vaults
 microsoft.search/searchservices
 microsoft.servicebus/namespaces
@@ -87,6 +89,7 @@ microsoft.sql/servers/databases
 microsoft.sql/servers/elasticpools
 microsoft.storage/storageaccounts
 microsoft.synapse/workspaces
+microsoft.web/certificates
 microsoft.web/serverfarms
 microsoft.web/sites
 microsoft.web/staticsites
