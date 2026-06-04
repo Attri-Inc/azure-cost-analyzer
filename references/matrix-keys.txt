@@ -1,6 +1,7 @@
 microsoft.alertsmanagement/smartdetectoralertrules
 microsoft.apimanagement/service
 microsoft.app/containerapps
+microsoft.app/jobs
 microsoft.app/managedenvironments
 microsoft.app/managedenvironments/managedcertificates
 microsoft.batch/batchaccounts
@@ -62,6 +63,7 @@ microsoft.network/natgateways
 microsoft.network/networkinterfaces
 microsoft.network/networksecuritygroups
 microsoft.network/privatednszones
+microsoft.network/privatednszones/virtualnetworklinks
 microsoft.network/privateendpoints
 microsoft.network/publicipaddresses
 microsoft.network/publicipprefixes
