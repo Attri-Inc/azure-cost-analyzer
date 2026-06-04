@@ -20,10 +20,13 @@ microsoft.compute/disks
 microsoft.compute/galleries
 microsoft.compute/images
 microsoft.compute/snapshots
+microsoft.compute/sshpublickeys
 microsoft.compute/virtualmachines
+microsoft.compute/virtualmachines/extensions
 microsoft.compute/virtualmachinescalesets
 microsoft.containerinstance/containergroups
 microsoft.containerregistry/registries
+microsoft.containerregistry/registries/webhooks
 microsoft.containerservice/managedclusters
 microsoft.databricks/workspaces
 microsoft.datafactory/factories
@@ -39,6 +42,7 @@ microsoft.eventgrid/topics
 microsoft.eventhub/namespaces
 microsoft.insights/actiongroups
 microsoft.insights/activitylogalerts
+microsoft.insights/autoscalesettings
 microsoft.insights/components
 microsoft.insights/metricalerts
 microsoft.insights/scheduledqueryrules
@@ -92,4 +96,5 @@ microsoft.synapse/workspaces
 microsoft.web/certificates
 microsoft.web/serverfarms
 microsoft.web/sites
+microsoft.web/sites/slots
 microsoft.web/staticsites
