@@ -1,0 +1,29 @@
+# Claude Code auto-memory
+.claude/auto-memory/dirty-files
+
+# Claude Code local/machine-specific state (do NOT publish)
+.claude/auto-memory/
+.claude/settings.local.json
+
+# Generated skill OUTPUT and runtime cache — may contain REAL Azure data (sub IDs,
+# resource names, IPs, domains). NEVER commit. The skill writes these to ~/azure-cost-analysis,
+# but these patterns also guard against accidental in-repo output.
+azure-cost-analysis/
+*-cost-analysis.md
+*-discovered-types.txt
+*-discriminated-kinds.txt
+*-findings.jsonl
+*-verification.jsonl
+*-all-names.txt
+*.cache/
+
+# Keep the two reference files that legitimately end in "-cost-analysis.md"
+# (they are skill content, NOT generated reports).
+!references/ai-ml-integration-cost-analysis.md
+!references/networking-cost-analysis.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~

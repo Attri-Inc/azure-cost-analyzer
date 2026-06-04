@@ -1,0 +1,21 @@
+Azure Resource Group Cost Analyzer
+Copyright 2026 Attri Inc.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+---
+
+This software is a Claude Code skill that analyzes Microsoft Azure resource
+groups using the Azure CLI and public Azure APIs (Azure Resource Graph,
+Microsoft Cost Management, and the Azure Retail Prices API).
+
+"Microsoft", "Azure", and related names and logos are trademarks of Microsoft
+Corporation. This project is an independent, community tool and is NOT
+affiliated with, endorsed by, or sponsored by Microsoft Corporation.
+
+Pricing figures, CLI commands, and KQL queries included in the reference files
+are factual references compiled from publicly available Microsoft documentation
+and the live Azure Retail Prices API. They are provided for convenience and may
+change at any time; always verify against the live Azure Retail Prices API and
+official Microsoft documentation. This software performs read-only analysis and
+emits remediation commands for human review — it does not execute changes.

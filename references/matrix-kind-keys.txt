@@ -1,0 +1,3 @@
+microsoft.web/sites|app|Agent1-Compute|Web App (App Service)
+microsoft.web/sites|functionapp|Agent1-Compute|Function App
+microsoft.web/sites|workflowapp|Agent4-Observability|Logic App (Standard)
