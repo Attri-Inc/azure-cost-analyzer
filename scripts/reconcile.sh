@@ -40,7 +40,18 @@ KINDS="$OUT/$RG-discriminated-kinds.txt"   # optional: lines "microsoft.web/site
 
 # --- Input guards (fail LOUDLY, never silently invert the gate) ---
 [ -s "$KEYS" ] || { echo "FATAL: matrix-keys.txt missing or empty at: $KEYS" >&2; exit 2; }
-[ -s "$DISC" ] || { echo "FATAL: discovered-types.txt missing or empty at: $DISC" >&2; exit 2; }
+[ -f "$DISC" ] || { echo "FATAL: discovered-types.txt missing at: $DISC (run preflight/Phase 2 first)" >&2; exit 2; }
+
+# Empty resource group (0 discovered types) is trivially complete — attest and exit 0.
+if [ ! -s "$DISC" ]; then
+  echo "=================================================================="
+  echo " Completeness Reconciliation - resource group: $RG"
+  echo "=================================================================="
+  echo "Discovered distinct ARM types : 0 (empty resource group)"
+  echo ""
+  echo "ATTESTATION: 0 of 0 resource types analyzed, 0 gaps."
+  exit 0
+fi
 
 shopt -s nullglob
 ANALYSIS_FILES=("$OUT/$RG"-*-analysis.md)
