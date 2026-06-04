@@ -2,6 +2,7 @@ microsoft.alertsmanagement/smartdetectoralertrules
 microsoft.apimanagement/service
 microsoft.app/containerapps
 microsoft.app/managedenvironments
+microsoft.app/managedenvironments/managedcertificates
 microsoft.batch/batchaccounts
 microsoft.billingbenefits/savingsplans
 microsoft.cache/redis
