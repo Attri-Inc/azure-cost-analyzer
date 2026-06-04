@@ -9,6 +9,9 @@ microsoft.capacity/reservationorders
 microsoft.cdn/profiles
 microsoft.cognitiveservices/accounts
 microsoft.cognitiveservices/accounts/projects
+microsoft.communication/communicationservices
+microsoft.communication/emailservices
+microsoft.communication/emailservices/domains
 microsoft.compute/availabilitysets
 microsoft.compute/disks
 microsoft.compute/galleries
