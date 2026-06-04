@@ -1,3 +1,4 @@
+microsoft.alertsmanagement/smartdetectoralertrules
 microsoft.apimanagement/service
 microsoft.app/containerapps
 microsoft.app/managedenvironments
