@@ -8,6 +8,7 @@ microsoft.cache/redisenterprise
 microsoft.capacity/reservationorders
 microsoft.cdn/profiles
 microsoft.cognitiveservices/accounts
+microsoft.cognitiveservices/accounts/projects
 microsoft.compute/availabilitysets
 microsoft.compute/disks
 microsoft.compute/galleries
