@@ -65,7 +65,7 @@ SKUs the API doesn't list), so every resource always has a meaningful cost and a
 Clone into your Claude Code skills directory (or your project's `.claude/skills/`):
 
 ```bash
-git clone https://github.com/<org>/azure-cost-analyzer.git ~/.claude/skills/azure-cost-analyzer
+git clone https://github.com/Attri-Inc/azure-cost-analyzer.git ~/.claude/skills/azure-cost-analyzer
 ```
 
 The analyst subagent ships with the skill at `.claude/agents/azure-infra-engineer.md`.

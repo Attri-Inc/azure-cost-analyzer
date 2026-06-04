@@ -6,7 +6,7 @@ Please report security issues **privately** — do not open a public GitHub issu
 
 - Use GitHub's **private vulnerability reporting** (Security → Report a vulnerability) on this
   repository, **or**
-- Email **security@attri.ai** with details and steps to reproduce.
+- Email **hello@attri.ai** with details and steps to reproduce.
 
 We aim to acknowledge reports within 5 business days.
 
