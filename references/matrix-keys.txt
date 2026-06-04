@@ -62,6 +62,7 @@ microsoft.network/loadbalancers
 microsoft.network/natgateways
 microsoft.network/networkinterfaces
 microsoft.network/networksecuritygroups
+microsoft.network/networkwatchers
 microsoft.network/privatednszones
 microsoft.network/privatednszones/virtualnetworklinks
 microsoft.network/privateendpoints
