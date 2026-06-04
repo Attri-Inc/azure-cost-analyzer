@@ -10,6 +10,7 @@ microsoft.cache/redis
 microsoft.cache/redisenterprise
 microsoft.capacity/reservationorders
 microsoft.cdn/profiles
+microsoft.cdn/profiles/afdendpoints
 microsoft.cognitiveservices/accounts
 microsoft.cognitiveservices/accounts/projects
 microsoft.communication/communicationservices
